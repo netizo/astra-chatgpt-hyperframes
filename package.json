@@ -17,6 +17,6 @@
     "compare": "node scripts/compare.mjs"
   },
   "dependencies": {
-    "hyperframes": "0.8.29"
+    "hyperframes": "0.8.231"
   }
 }
